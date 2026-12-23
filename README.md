@@ -27,50 +27,7 @@
   </a>
 </p>
 
-**Tap a tool to see my level**
-
-<details>
-<summary><b>Adobe Illustrator</b></summary>
-<br>
-<img src="assets/tool-0.svg" width="420" alt="Adobe Illustrator: Expert, Vector Design">
-</details>
-<details>
-<summary><b>Adobe Photoshop</b></summary>
-<br>
-<img src="assets/tool-1.svg" width="420" alt="Adobe Photoshop: Advanced, Photo Editing">
-</details>
-<details>
-<summary><b>Figma</b></summary>
-<br>
-<img src="assets/tool-2.svg" width="420" alt="Figma: Basic, UI Design">
-</details>
-<details>
-<summary><b>Canva</b></summary>
-<br>
-<img src="assets/tool-3.svg" width="420" alt="Canva: Expert, Quick Design">
-</details>
-<details>
-<summary><b>Blender</b></summary>
-<br>
-<img src="assets/tool-4.svg" width="420" alt="Blender: Intermediate, 3D Modeling">
-</details>
-<details>
-<summary><b>Adobe Premiere Pro</b></summary>
-<br>
-<img src="assets/tool-5.svg" width="420" alt="Adobe Premiere Pro: Intermediate, Video Editing">
-</details>
-<details>
-<summary><b>DaVinci Resolve</b></summary>
-<br>
-<img src="assets/tool-6.svg" width="420" alt="DaVinci Resolve: Intermediate, Color Grading">
-</details>
-<details>
-<summary><b>Mailchimp</b></summary>
-<br>
-<img src="assets/tool-7.svg" width="420" alt="Mailchimp: Expert, Marketing">
-</details>
-
-<p align="center"><a href="https://amirsportfolio.vercel.app/#tools"><b>Open the real spinning wheel →</b></a></p>
+<p align="center"><a href="https://amirsportfolio.vercel.app/#tools"><img src="assets/btn-spin.svg" height="40" alt="Scroll the real wheel with sound"></a></p>
 
 **Code:** HTML, CSS, JavaScript, TypeScript, React, Three.js, Tailwind CSS
 
