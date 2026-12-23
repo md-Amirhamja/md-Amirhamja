@@ -16,6 +16,13 @@
   <a href="mailto:amirhamja200516@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email me"></a>
 </p>
 
+## About me
+
+- Studying B.Sc. in Computer Science & Engineering at Daffodil International University, graduating 2028
+- Designing logos, brand identities, banners and business cards
+- Building websites with HTML, CSS and JavaScript, and modelling in 3D with Blender
+- Open to collaborating on projects where design and engineering work together
+
 ## Tools I use
 
 <p align="center">
