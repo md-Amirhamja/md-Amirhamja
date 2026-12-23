@@ -46,3 +46,7 @@
 </p>
 
 Logos, brand identities and 3D models are on [my portfolio](https://amirsportfolio.vercel.app/#work).
+
+## Contact
+
+Open to design and web projects. Email me at [amirhamja200516@gmail.com](mailto:amirhamja200516@gmail.com).
